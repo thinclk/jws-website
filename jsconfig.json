@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["apps/web/src/*"],
+      "#api/*": ["apps/api/src/*"],
+      "#shared/*": ["packages/shared/*"]
+    }
+  }
+}

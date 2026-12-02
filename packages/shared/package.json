@@ -1,0 +1,8 @@
+{
+  "name": "@jws/shared",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./constants": "./src/constants/index.js"
+  }
+}
