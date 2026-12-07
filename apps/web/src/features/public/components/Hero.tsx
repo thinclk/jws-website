@@ -29,8 +29,8 @@ export function Hero({ settings, previewImage }: HeroProps) {
   };
 
   return (
-    <section id="top" className="p-4 sm:p-6 lg:p-8">
-      <div className="relative mx-auto max-w-7xl overflow-hidden rounded-[1.75rem] bg-gradient-to-br from-hero-navy via-hero-blue-deep to-hero-blue shadow-[0_30px_80px_-20px_rgba(5,11,44,0.55)] ring-1 ring-white/15 sm:rounded-[2.25rem]">
+    <section id="top" className="px-4 pb-4 pt-24 sm:px-6 sm:pb-6 sm:pt-28 lg:px-8 lg:pb-8">
+      <div className="relative w-full overflow-hidden rounded-[1.75rem] bg-gradient-to-br from-hero-navy via-hero-blue-deep to-hero-blue shadow-[0_30px_80px_-20px_rgba(5,11,44,0.55)] ring-1 ring-white/15 sm:rounded-[2.25rem]">
         <div
           className="pointer-events-none absolute -inset-y-1/4 left-1/3 w-1/3 rotate-12 bg-gradient-to-r from-transparent via-white/15 to-transparent"
           aria-hidden="true"
@@ -99,7 +99,7 @@ export function Hero({ settings, previewImage }: HeroProps) {
         </div>
       </div>
 
-      <div className="mx-auto grid max-w-7xl grid-cols-2 gap-6 px-4 py-12 sm:px-6 lg:grid-cols-4 lg:gap-4 lg:py-16">
+      <div className="grid w-full grid-cols-2 gap-6 px-4 py-12 sm:px-6 lg:grid-cols-4 lg:gap-4 lg:px-8 lg:py-16">
         {stats.map((stat) => {
           const Icon = stat.icon;
           return (

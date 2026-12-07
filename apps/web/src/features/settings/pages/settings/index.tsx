@@ -77,12 +77,8 @@ export function Settings() {
           <CardDescription>Shown in the site header and footer.</CardDescription>
         </CardHeader>
         <CardContent className="flex items-center gap-4">
-          <div className="flex h-16 w-16 items-center justify-center overflow-hidden rounded-lg border bg-muted">
-            {form["company-logo"] ? (
-              <img src={form["company-logo"]} alt="Company logo" className="h-full w-full object-contain" />
-            ) : (
-              <span className="text-xs text-muted-foreground">No logo</span>
-            )}
+          <div className="flex h-16 w-48 items-center justify-center overflow-hidden rounded-lg border bg-muted p-2">
+            <img src="/logo.png" alt="Company logo" className="h-full w-full object-contain" />
           </div>
           <div>
             <Input

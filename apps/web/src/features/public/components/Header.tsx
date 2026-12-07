@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Menu, Sparkles, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { Button } from "@/shared/components/ui/button";
 import { cn } from "@/shared/components/ui/utils";
 import type { PublicSettings } from "@/shared/types";
@@ -24,13 +24,7 @@ export function Header({ settings }: HeaderProps) {
     <div className="fixed inset-x-0 top-0 z-50 px-4 pt-4 sm:px-6 sm:pt-6">
       <header className="mx-auto flex h-14 max-w-4xl items-center justify-between rounded-full border border-white/40 bg-white/60 pl-3 pr-1.5 shadow-[0_8px_30px_rgba(15,23,42,0.12)] backdrop-blur-xl supports-[backdrop-filter]:bg-white/50 sm:pl-4 sm:pr-2">
         <a href="#top" className="flex items-center">
-          {settings["company-logo"] ? (
-            <img src={settings["company-logo"]} alt={companyName} className="h-9 w-auto object-contain sm:h-10" />
-          ) : (
-            <span className="flex h-9 w-9 items-center justify-center rounded-full bg-primary text-primary-foreground sm:h-10 sm:w-10">
-              <Sparkles className="h-4 w-4" />
-            </span>
-          )}
+          <img src="/logo.png" alt={companyName} className="h-9 w-auto object-contain sm:h-10" />
           <span className="sr-only">{companyName}</span>
         </a>
 

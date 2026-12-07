@@ -1,4 +1,3 @@
-import { useEffect, useState } from "react";
 import { NavLink, Outlet, Link } from "react-router";
 import {
   LayoutDashboard,
@@ -20,7 +19,6 @@ import {
 } from "@/shared/components/ui/dropdown-menu";
 import { Button } from "@/shared/components/ui/button";
 import { cn } from "@/shared/components/ui/utils";
-import { getPublicSettings } from "@/shared/services/api";
 import type { AdminUser } from "@/shared/types";
 
 interface AdminLayoutProps {
@@ -37,7 +35,6 @@ const menuItems = [
 ];
 
 export function AdminLayout({ currentUser, onLogout }: AdminLayoutProps) {
-  const [logo, setLogo] = useState("");
   const displayName = currentUser?.name || currentUser?.username || "Admin";
   const initials = displayName
     .split(" ")
@@ -46,23 +43,11 @@ export function AdminLayout({ currentUser, onLogout }: AdminLayoutProps) {
     .slice(0, 2)
     .toUpperCase();
 
-  useEffect(() => {
-    getPublicSettings()
-      .then((settings) => setLogo(settings["company-logo"] || ""))
-      .catch(() => {});
-  }, []);
-
   return (
     <div className="flex min-h-dvh bg-background">
       <aside className="hidden w-64 flex-col bg-sidebar text-sidebar-foreground md:flex">
         <div className="flex h-16 items-center justify-center border-b border-sidebar-border px-6">
-          {logo ? (
-            <img src={logo} alt="" className="h-10 w-auto object-contain" />
-          ) : (
-            <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-sidebar-primary text-sidebar-primary-foreground">
-              <Sparkles className="h-4 w-4" />
-            </div>
-          )}
+          <img src="/logo.png" alt="JWS Cleaning Services" className="h-10 w-auto object-contain" />
         </div>
 
         <nav className="flex-1 space-y-1 overflow-y-auto px-3 py-4">
@@ -104,13 +89,7 @@ export function AdminLayout({ currentUser, onLogout }: AdminLayoutProps) {
       <div className="flex min-w-0 flex-1 flex-col">
         <header className="flex h-16 items-center justify-between border-b bg-card px-4 md:px-6">
           <div className="md:hidden">
-            {logo ? (
-              <img src={logo} alt="" className="h-8 w-auto object-contain" />
-            ) : (
-              <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary text-primary-foreground">
-                <Sparkles className="h-4 w-4" />
-              </div>
-            )}
+            <img src="/logo.png" alt="JWS Cleaning Services" className="h-8 w-auto object-contain" />
           </div>
           <div className="ml-auto flex items-center gap-3">
             <DropdownMenu>

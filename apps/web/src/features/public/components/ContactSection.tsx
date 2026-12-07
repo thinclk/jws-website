@@ -51,7 +51,7 @@ export function ContactSection({ settings, services }: ContactSectionProps) {
   ].filter(Boolean) as { icon: typeof Phone; label: string; href?: string }[];
 
   return (
-    <section id="contact" className="mx-auto max-w-6xl px-4 py-20 sm:px-6">
+    <section id="contact" className="w-full px-4 py-20 sm:px-6 lg:px-8">
       <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)]">
         <div>
           <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Get your free quote</h2>

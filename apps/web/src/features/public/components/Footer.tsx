@@ -1,5 +1,4 @@
 import { Link } from "react-router";
-import { Sparkles } from "lucide-react";
 import type { PublicSettings, Service } from "@/shared/types";
 
 interface FooterProps {
@@ -13,19 +12,10 @@ export function Footer({ settings, services }: FooterProps) {
 
   return (
     <footer className="border-t bg-card">
-      <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+      <div className="w-full px-4 py-12 sm:px-6 lg:px-8">
         <div className="grid gap-8 sm:grid-cols-3">
           <div>
-            <div className="flex items-center gap-2">
-              {settings["company-logo"] ? (
-                <img src={settings["company-logo"]} alt={companyName} className="h-8 w-8 rounded-lg object-contain" />
-              ) : (
-                <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary text-primary-foreground">
-                  <Sparkles className="h-4 w-4" />
-                </span>
-              )}
-              <span className="font-semibold">{companyName}</span>
-            </div>
+            <img src="/logo.png" alt={companyName} className="h-10 w-auto object-contain" />
             <p className="mt-3 max-w-xs text-sm text-muted-foreground">
               {settings["company-address"] || "Professional exterior cleaning for homes and businesses."}
             </p>

@@ -7,7 +7,7 @@ const defaultSettings = [
   { name: "company-phone", value: "(555) 013-4820" },
   { name: "company-email", value: "hello@jwscleaning.com" },
   { name: "company-address", value: "128 Maple Grove Ave, Riverside, CA" },
-  { name: "company-logo", value: "" },
+  { name: "company-logo", value: "/logo.png" },
   { name: "hero-headline", value: "Cleaning that shows, results that last." },
   { name: "hero-subheadline", value: "From front lawns to rooftops, JWS Cleaning Services brings your property back to life — book a free quote today." },
   { name: "business-hours", value: "Mon - Sat: 8:00 AM - 6:00 PM" },

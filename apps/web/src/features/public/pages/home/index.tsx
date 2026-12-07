@@ -14,7 +14,7 @@ const fallbackSettings: PublicSettings = {
   "company-phone": "",
   "company-email": "",
   "company-address": "",
-  "company-logo": "",
+  "company-logo": "/logo.png",
   "hero-headline": "Cleaning that shows, results that last.",
   "hero-subheadline": "From front lawns to rooftops, JWS Cleaning Services brings your property back to life.",
   "business-hours": "",

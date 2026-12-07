@@ -17,7 +17,7 @@ const DEFAULTS = {
   "company-phone": "",
   "company-email": "",
   "company-address": "",
-  "company-logo": "",
+  "company-logo": "/logo.png",
   "hero-headline": "Cleaning that shows, results that last.",
   "hero-subheadline": "From lawns to rooftops, JWS Cleaning Services brings your property back to life.",
   "business-hours": "Mon - Sat: 8:00 AM - 6:00 PM",
