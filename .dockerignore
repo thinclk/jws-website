@@ -1,0 +1,12 @@
+node_modules
+apps/*/node_modules
+packages/*/node_modules
+apps/web/dist
+.env
+.env.*
+!.env.example
+.git
+.gitignore
+*.log
+apps/api/src/storage/images/**/*
+!apps/api/src/storage/images/**/.gitkeep
